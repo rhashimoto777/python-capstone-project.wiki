@@ -1,7 +1,2 @@
-# Python実装系
-
-### StreamLit
-- Youtubeで検索すると分かりやすい動画が色々出てくる
-  - https://www.youtube.com/watch?v=4nsTce1Oce8
-- インストール方法の解説（エラー対応も含む）
-  - https://ikuoblog.com/streamlit-install-error/
+confluenceに移行した：
+https://rhdojo.atlassian.net/wiki/spaces/~712020ca0f8221407b440b8d4c1a0660e8be32/pages/15728660/TIPS
